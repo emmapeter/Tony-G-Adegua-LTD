@@ -21,7 +21,7 @@ export default function Team() {
           {team.map((person) => (
             <li key={person.name} className="reveal">
               <div className="person" data-tilt>
-                <Image src={`/images/team/${person.photo}.${person.extension || "jpg"}`} alt={person.name} width={400} height={500} sizes="(min-width: 900px) 25vw, 50vw" />
+                <Image src={`/images/team/${person.photo}.${person.extension || "jpg"}`} alt={person.name} width={400} height={500} sizes="(min-width: 900px) 25vw, 50vw" className={person.photo === "engineer" ? "engineer-portrait" : undefined} />
                 <div>
                   <h3>{person.name}</h3>
                   <p>{person.role}</p>
